@@ -64,13 +64,13 @@ This page describes the metadata file used for L2 products.
       <tr><td class="level-2">&nbsp;&nbsp;earth_sun_distance</td><td>float</td><td>Earth–Sun distance [AU]</td></tr>
 
       <tr><td class="level-2">&nbsp;&nbsp;solar_angles</td><td>object</td><td></td></tr>
-      <tr><td class="level-3">&nbsp;&nbsp;&nbsp;&nbsp;view:sun_elevation</td><td>float</td><td>Solar elevation angle [deg]</td></tr>
-      <tr><td class="level-3">&nbsp;&nbsp;&nbsp;&nbsp;view:sun_azimuth</td><td>float</td><td>Solar azimuth angle [deg]</td></tr>
+      <tr><td class="level-3">&nbsp;&nbsp;&nbsp;&nbsp;view:sun_elevation</td><td>float</td><td>Solar elevation angle above the horizon at the scene centre [deg]</td></tr>
+      <tr><td class="level-3">&nbsp;&nbsp;&nbsp;&nbsp;view:sun_azimuth</td><td>float</td><td>Solar azimuth angle at the scene centre, clockwise from true (geodetic) north [deg]</td></tr>
 
       <tr><td class="level-2">&nbsp;&nbsp;viewing_angles</td><td>object</td><td></td></tr>
-      <tr><td class="level-3">&nbsp;&nbsp;&nbsp;&nbsp;view:off_nadir</td><td>float</td><td>Off-nadir viewing angle [deg]</td></tr>
-      <tr><td class="level-3">&nbsp;&nbsp;&nbsp;&nbsp;view:incident_angle</td><td>float</td><td>Incident angle [deg]</td></tr>
-      <tr><td class="level-3">&nbsp;&nbsp;&nbsp;&nbsp;view:azimuth</td><td>float</td><td>Viewing azimuth [deg]</td></tr>
+      <tr><td class="level-3">&nbsp;&nbsp;&nbsp;&nbsp;view:off_nadir</td><td>float</td><td>Off-nadir angle [deg], measured at the satellite between the nadir direction and the line of sight to the scene centre</td></tr>
+      <tr><td class="level-3">&nbsp;&nbsp;&nbsp;&nbsp;view:incident_angle</td><td>float</td><td>Incidence angle [deg], measured at the scene centre between the local vertical and the line of sight to the satellite.</td></tr>
+      <tr><td class="level-3">&nbsp;&nbsp;&nbsp;&nbsp;view:azimuth</td><td>float</td><td>Viewing azimuth [deg]: direction of view from the sub-satellite point towards the scene centre, clockwise from true (geodetic) north.</td></tr>
 
       <tr><td class="level-2">&nbsp;&nbsp;surface_altitude_median</td><td>float</td><td>Median surface elevation [km]</td></tr>
 
