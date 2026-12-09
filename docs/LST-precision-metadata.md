@@ -17,20 +17,20 @@ This page describes the metadata file used for L2 products.
       <tr><td class="level-1">aoi_data_coverage</td><td>float</td><td>AOI percentage actually covered by valid data<br><em>Present from workflow version 0.26.29 (21 September 2026).</em></td></tr>
       <tr><td class="level-1">day_flag</td><td>bool</td><td>True if daytime acquisition</td></tr>
       <tr><td class="level-1">cloud_cover_computed</td><td>bool</td><td>Indicates if cloud cover was computed</td></tr>
-      <tr><td class="level-1">product_id</td><td>string</td><td>The name of this product</td></tr>
-      <tr><td class="level-1">platform</td><td>string</td><td>The name of the spacecraft (e.g. SBA01)</td></tr>
+      <tr><td class="level-1">product_id</td><td>string</td><td>Unique product identifier: `lstprecision_<platform>_<acquisition time>_<geometry hash>_<processing time>`</td></tr>
+      <tr><td class="level-1">platform</td><td>string</td><td>The name of the spacecraft (e.g. sba01)</td></tr>
       <tr><td class="level-1">product_type</td><td>string</td><td>"L2"</td></tr>
       <tr><td class="level-1">product_name</td><td>string</td><td>"LSTprecision"</td></tr>
       <tr><td class="level-1">processing_scenario</td><td>string</td><td>A standardized label describing the atmospheric-correction processing mode. It depends on atmospheric_data_source: CAMS → NRT (Near Real Time); ERA5 → RPR (Reprocessed)</td></tr>
       <tr><td class="level-1">acquisition_id</td><td>string</td><td>Location and time of acquisition</td></tr>
       <tr><td class="level-1">acquisition_datetime</td><td>string</td><td>Date and time of the acquisition, ISO 8601 format at UTC time</td></tr>
-      <tr><td class="level-1">processing_time</td><td>string</td><td>Processing start time in ISO 8601 format at UTC time (e.g. 2026-01-14T14:12:48.694957Z)</td></tr>
+      <tr><td class="level-1">processing_time</td><td>string</td><td>Creation time of the product, ISO 8601 format at UTC time </td></tr>
       <tr><td class="level-1">workflow_version</td><td>string</td><td>Version of the workflow used for processing these data.<br><em>Present from workflow version 0.18.1 (17 March 2026).</em></td></tr>
       <tr><td class="level-1">parent_product_id</td><td>string</td><td>Identifier of the parent product used as input to generate the current product (lineage reference).<br><em>Present from workflow version 0.18.1 (17 March 2026); previously named <code>parent_product_key</code>.</em></td></tr>
       <tr><td class="level-1">link</td><td>string</td><td><a href= "https://constellr.github.io/product-lst/Technical-specification/"> URL with complementary documentation and data access info</a></td></tr>
       <tr><td class="level-1">source</td><td>string</td><td>"constellr"</td></tr>
       <tr><td class="level-1">atmospheric_data_source</td><td>string</td><td>Atmospheric dataset used for atmospheric correction (allowed values: ERA5 or CAMS).</td></tr>
-      <tr><td class="level-1">elevation_data_source</td><td>string</td><td>DEM used for geometric/topographic correction (usually "Copernicus GLO30")</td></tr>
+      <tr><td class="level-1">elevation_data_source</td><td>string</td><td>Digital elevation model used ("cop-dem-glo-90" or "cop-dem-glo-30")</td></tr>
       <tr><td class="level-1">aerosol_model</td><td>string</td><td>"RURAL"</td></tr>
       <tr><td class="level-1">thick_cloud_percentage</td><td>float</td><td>Percentage of pixels covered by thick clouds</td></tr>
       <tr><td class="level-1">thin_cloud_percentage</td><td>float</td><td>Percentage of pixels covered by thin clouds</td></tr>
@@ -61,7 +61,7 @@ This page describes the metadata file used for L2 products.
       <tr><td class="level-3">&nbsp;&nbsp;&nbsp;&nbsp;lat</td><td>float</td><td>Latitude</td></tr>
 
       <tr><td class="level-2">&nbsp;&nbsp;bbox</td><td>number array</td><td>Bounding box (WGS84)</td></tr>
-      <tr><td class="level-2">&nbsp;&nbsp;earth_sun_distance</td><td>float</td><td>Earth–Sun distance</td></tr>
+      <tr><td class="level-2">&nbsp;&nbsp;earth_sun_distance</td><td>float</td><td>Earth–Sun distance [AU]</td></tr>
 
       <tr><td class="level-2">&nbsp;&nbsp;solar_angles</td><td>object</td><td></td></tr>
       <tr><td class="level-3">&nbsp;&nbsp;&nbsp;&nbsp;view:sun_elevation</td><td>float</td><td>Solar elevation angle [deg]</td></tr>
@@ -78,7 +78,7 @@ This page describes the metadata file used for L2 products.
       <tr><td class="level-1">sensors</td><td>object</td><td></td></tr>
       <tr><td class="level-2">&nbsp;&nbsp;acquisition_starttime</td><td>string</td><td>ISO-8601 start time of imagery acquisition</td></tr>
       <tr><td class="level-2">&nbsp;&nbsp;acquisition_endtime</td><td>string</td><td>ISO-8601 end time of imagery acquisition</td></tr>
-      <tr><td class="level-2">&nbsp;&nbsp;sensor</td><td>object</td><td>"VNIR" or "TIR"</td></tr>
+      <tr><td class="level-2">&nbsp;&nbsp;sensor</td><td>object</td><td>"VNIR" (daytime data only)</td></tr>
       <tr><td class="level-3">&nbsp;&nbsp;&nbsp;sensor_id</td><td>string array</td><td>Identifier of the sensor instrument that acquired the observations.</td></tr>
       <tr><td class="level-3">&nbsp;&nbsp;&nbsp;record_id</td><td>string array</td><td>List of record IDs forming the product</td></tr>
       
@@ -89,7 +89,7 @@ This page describes the metadata file used for L2 products.
       <tr><td class="level-4">&nbsp;&nbsp;&nbsp;&nbsp;band_centre</td><td>float</td><td>Wavelength of band centre</td></tr>
       <tr><td class="level-4">&nbsp;&nbsp;&nbsp;&nbsp;band_width</td><td>float</td><td>Width of the band</td></tr>
       <tr><td class="level-4">&nbsp;&nbsp;&nbsp;&nbsp;band_wavelength_unit</td><td>string</td><td>µm</td></tr>
-      <tr><td class="level-4">&nbsp;&nbsp;&nbsp;&nbsp;resolutions</td><td>number array</td><td>Spatial resolution for this band</td></tr>
+      <tr><td class="level-4">&nbsp;&nbsp;&nbsp;&nbsp;resolutions</td><td>number array</td><td>Pixel width and height for this band; the height is negative because the origin is the upper-left corner (e.g. [10.0, -10.0])</td></tr>
       <tr><td class="level-4">&nbsp;&nbsp;&nbsp;&nbsp;resolution_unit</td><td>string</td><td>m</td></tr>
       <tr><td class="level-4">&nbsp;&nbsp;&nbsp;&nbsp;dimensions</td><td>integer array</td><td>Rows and columns of the image</td></tr>
 
@@ -384,5 +384,5 @@ This page describes the metadata file used for L2 products.
 
   <br>
   <p style="text-align: right; font-size: 0.8rem; color: #777;">
-    Last update: October, 2026
+    Last update: December, 2026
   </p>
