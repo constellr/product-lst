@@ -619,3 +619,15 @@ td:nth-child(2) {
   font-style: italic;
   color: #777;
 }
+/* Collapsible per-band rows in specification tables (see javascripts/band-toggle.js) */
+tr.band-toggle-row {
+  cursor: pointer;
+}
+
+tr.band-toggle-row .band-toggle::before {
+  content: "▸ ";
+}
+
+tr.band-toggle-row.open .band-toggle::before {
+  content: "▾ ";
+}
