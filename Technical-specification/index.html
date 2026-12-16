@@ -334,9 +334,18 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#overview-product-specifications" class="md-nav__link">
+  <a href="#product-specifications" class="md-nav__link">
     <span class="md-ellipsis">
-      Overview Product Specifications
+      Product Specifications
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#detailed-performance-specifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      Detailed Performance Specifications
     </span>
   </a>
   
@@ -346,15 +355,6 @@
   <a href="#coverage-by-aoi-size" class="md-nav__link">
     <span class="md-ellipsis">
       Coverage by AOI Size
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#footnotes" class="md-nav__link">
-    <span class="md-ellipsis">
-      Footnotes
     </span>
   </a>
   
@@ -425,6 +425,28 @@
   
   <span class="md-ellipsis">
     Calibration and Validation
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../LST-precision-known-issues/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Known Issues
     
   </span>
   
@@ -1581,7 +1603,7 @@
 
 
 <h1 id="technical-specifications"><strong>Technical Specifications</strong></h1>
-<h2 id="overview-product-specifications" style="margin-bottom: 5px;">Overview Product Specifications</h2>
+<h2 id="product-specifications" style="margin-bottom: 5px;">Product Specifications</h2>
 <table>
 <thead>
 <tr>
@@ -1591,8 +1613,12 @@
 </thead>
 <tbody>
 <tr>
+<td><strong>Type of images</strong></td>
+<td>Surface Temperature (TIR) Day and Night  <br> Surface Reflectance (VNIR) Day</td>
+</tr>
+<tr>
 <td><strong>Spatial Resolution <sup id="fnref:custom-label"><a class="footnote-ref" href="#fn:custom-label">1</a></sup></strong></td>
-<td>30 m</td>
+<td>TIR: 30 m (10 m sharpened) <br> VNIR: 10/20 m</td>
 </tr>
 <tr>
 <td><strong>Swath</strong></td>
@@ -1619,20 +1645,16 @@
 <td>01:30 am/pm <br> 10:30 am/pm</td>
 </tr>
 <tr>
-<td><strong>Type of images</strong></td>
-<td>Day and night imagery</td>
-</tr>
-<tr>
 <td><strong>Acquisition Angle</strong></td>
 <td>Up to 30°</td>
 </tr>
 <tr>
-<td><strong>Temperature accuracy <sup id="fnref:6"><a class="footnote-ref" href="#fn:6">6</a></sup></strong></td>
-<td>&lt; 1-2 K with 0.03 K NEDT</td>
+<td><strong>Temperature accuracy <sup id="fnref2:6"><a class="footnote-ref" href="#fn:6">6</a></sup></strong></td>
+<td>≤ 2 K</td>
 </tr>
 <tr>
 <td><strong>Spatial accuracy</strong></td>
-<td>&lt; 1 px</td>
+<td>≤ 15 m (TIR); ≤ 10 m (VNIR)</td>
 </tr>
 <tr>
 <td><strong>Data access</strong></td>
@@ -1653,6 +1675,258 @@
 <tr>
 <td><strong>Calibration and Validation</strong></td>
 <td>In-situ data validation following CEOS standards.  Patented cross calibration of HiVE with highly accurate calibrated public missions. <br> <a href="https://constellr.github.io/product-lst/LST-precision-cal-val-procedure/">Calibration and Validation</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="detailed-performance-specifications" style="margin-bottom: 5px;">Detailed Performance Specifications</h2>
+<style>
+table > thead > tr > th { border-bottom: 2px solid #888; }
+tr:has(.sep) td { border-bottom: 1.5px dashed #888; }
+</style>
+
+<table>
+<thead>
+<tr>
+<th>Characteristics</th>
+<th>In-flight Performance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="sep"><strong><em>Geometry</em></strong></span></td>
+<td></td>
+</tr>
+<tr>
+<td><span class="band-toggle"><strong>MTF at Nyquist <sup id="fnref:mtf"><a class="footnote-ref" href="#fn:mtf">9</a></sup></strong></span></td>
+<td><em>In space, along / across track</em></td>
+</tr>
+<tr>
+<td>TIR01 – 8.6 µm</td>
+<td>3 % / 8 %</td>
+</tr>
+<tr>
+<td>TIR02 – 9.2 µm</td>
+<td>3 % / 8 %</td>
+</tr>
+<tr>
+<td>TIR03 – 10.6 µm</td>
+<td>2 % / 4 %</td>
+</tr>
+<tr>
+<td>TIR04 – 11.75 µm</td>
+<td>1.5 % / 3 %</td>
+</tr>
+<tr>
+<td>VNIR02 – 490 nm</td>
+<td>0 % / 0 %</td>
+</tr>
+<tr>
+<td>VNIR03 – 560 nm</td>
+<td>0 % / 0 %</td>
+</tr>
+<tr>
+<td>VNIR04 – 665 nm</td>
+<td>1 % / 2 %</td>
+</tr>
+<tr>
+<td>VNIR05 – 705 nm</td>
+<td>27 % / 13 %</td>
+</tr>
+<tr>
+<td>VNIR06 – 740 nm</td>
+<td>24 % / 18 %</td>
+</tr>
+<tr>
+<td>VNIR07 – 783 nm</td>
+<td>21 % / 20 %</td>
+</tr>
+<tr>
+<td>VNIR08 – 842 nm</td>
+<td>3 % / 3 %</td>
+</tr>
+<tr>
+<td>VNIR09 – 865 nm</td>
+<td>16 % / 16 %</td>
+</tr>
+<tr>
+<td><span class="band-toggle"><strong>PSF FWHM <sup id="fnref:psf"><a class="footnote-ref" href="#fn:psf">10</a></sup></strong></span></td>
+<td><em>In space, along / across track [pixels]</em></td>
+</tr>
+<tr>
+<td>TIR01 – 8.6 µm</td>
+<td>2.0 / 1.7</td>
+</tr>
+<tr>
+<td>TIR02 – 9.2 µm</td>
+<td>2.0 / 1.7</td>
+</tr>
+<tr>
+<td>TIR03 – 10.6 µm</td>
+<td>2.2 / 1.9</td>
+</tr>
+<tr>
+<td>TIR04 – 11.75 µm</td>
+<td>2.2 / 2.0</td>
+</tr>
+<tr>
+<td>VNIR02 – 490 nm</td>
+<td>3.9 / 4.8</td>
+</tr>
+<tr>
+<td>VNIR03 – 560 nm</td>
+<td>2.2 / 4.3</td>
+</tr>
+<tr>
+<td>VNIR04 – 665 nm</td>
+<td>2.3 / 3.1</td>
+</tr>
+<tr>
+<td>VNIR05 – 705 nm</td>
+<td>1.2 / 1.5</td>
+</tr>
+<tr>
+<td>VNIR06 – 740 nm</td>
+<td>1.3 / 1.4</td>
+</tr>
+<tr>
+<td>VNIR07 – 783 nm</td>
+<td>1.3 / 1.4</td>
+</tr>
+<tr>
+<td>VNIR08 – 842 nm</td>
+<td>2.0 / 2.0</td>
+</tr>
+<tr>
+<td>VNIR09 – 865 nm</td>
+<td>1.4 / 1.4</td>
+</tr>
+<tr>
+<td><span class="band-toggle"><strong>L1C Geolocation</strong></span></td>
+<td><em>Nadir, sufficient number of GCPs</em></td>
+</tr>
+<tr>
+<td>TIR Absolute accuracy</td>
+<td>≤ 0.5 pixel (15 m)</td>
+</tr>
+<tr>
+<td>TIR Band-to-band co-registration</td>
+<td>≤ 0.5 pixel (15 m)</td>
+</tr>
+<tr>
+<td>VNIR Absolute accuracy</td>
+<td>≤ 1 pixel (10 m)</td>
+</tr>
+<tr>
+<td>VNIR Band-to-band co-registration</td>
+<td>≤ 1 pixel (10 m)</td>
+</tr>
+<tr>
+<td><span class="sep"><strong><em>Level-1 Radiometry</em></strong></span></td>
+<td></td>
+</tr>
+<tr>
+<td><span class="band-toggle"><strong>SNR (VNIR) <sup id="fnref3:snr"><a class="footnote-ref" href="#fn:snr">11</a></sup></strong></span></td>
+<td><em>SNR @ reference radiance [W/(m²·sr·µm)]</em></td>
+</tr>
+<tr>
+<td>VNIR02 – 490 nm (10 m)</td>
+<td>163 @ 128.0</td>
+</tr>
+<tr>
+<td>VNIR03 – 560 nm (10 m)</td>
+<td>135 @ 128.0</td>
+</tr>
+<tr>
+<td>VNIR04 – 665 nm (10 m)</td>
+<td>121 @ 108.0</td>
+</tr>
+<tr>
+<td>VNIR05 – 705 nm (20 m)</td>
+<td>113 @ 74.5</td>
+</tr>
+<tr>
+<td>VNIR06 – 740 nm (20 m)</td>
+<td>108 @ 68.0</td>
+</tr>
+<tr>
+<td>VNIR07 – 783 nm (20 m)</td>
+<td>109 @ 67.0</td>
+</tr>
+<tr>
+<td>VNIR08 – 842 nm (10 m)</td>
+<td>156 @ 103.0</td>
+</tr>
+<tr>
+<td>VNIR09 – 865 nm (20 m)</td>
+<td>87 @ 52.4</td>
+</tr>
+<tr>
+<td><span class="band-toggle"><strong>SNR (TIR) <sup id="fnref2:snr"><a class="footnote-ref" href="#fn:snr">11</a></sup></strong></span></td>
+<td><em>@ 300 K, 2-stage TDI</em></td>
+</tr>
+<tr>
+<td>TIR01 – 8.6 µm</td>
+<td>1210</td>
+</tr>
+<tr>
+<td>TIR02 – 9.2 µm</td>
+<td>1177</td>
+</tr>
+<tr>
+<td>TIR03 – 10.6 µm</td>
+<td>1300</td>
+</tr>
+<tr>
+<td>TIR04 – 11.75 µm</td>
+<td>709</td>
+</tr>
+<tr>
+<td><span class="band-toggle"><strong>NEDT (TIR) <sup id="fnref:snr"><a class="footnote-ref" href="#fn:snr">11</a></sup></strong></span></td>
+<td><em>@ 300 K, 2-stage TDI</em></td>
+</tr>
+<tr>
+<td>TIR01 – 8.6 µm</td>
+<td>0.044 K</td>
+</tr>
+<tr>
+<td>TIR02 – 9.2 µm</td>
+<td>0.049 K</td>
+</tr>
+<tr>
+<td>TIR03 – 10.6 µm</td>
+<td>0.050 K</td>
+</tr>
+<tr>
+<td>TIR04 – 11.75 µm</td>
+<td>0.102 K</td>
+</tr>
+<tr>
+<td><span class="band-toggle"><strong>Absolute radiometric accuracy</strong></span></td>
+<td><em>Radiance</em></td>
+</tr>
+<tr>
+<td>TIR</td>
+<td>≤ 3 %</td>
+</tr>
+<tr>
+<td>VNIR</td>
+<td>≤ 10 %</td>
+</tr>
+<tr>
+<td><span class="sep"><strong><em>Level-2 Radiometry</em></strong></span></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Surface reflectance accuracy</strong></td>
+<td>0.1·SR + 0.01</td>
+</tr>
+<tr>
+<td><strong>LST accuracy <sup id="fnref:6"><a class="footnote-ref" href="#fn:6">6</a></sup></strong></td>
+<td>≤ 2 K</td>
+</tr>
+<tr>
+<td><strong>Temporal stability</strong></td>
+<td>Not applicable; regular cross-calibrations ensure product stability.</td>
 </tr>
 </tbody>
 </table>
@@ -1685,12 +1959,13 @@
 ## Capability Statement
 This document is intented to always provide you the latest version of our capability statement. Download [here](https://constdataext.blob.core.windows.net/constellr-public/Capability_Statement/Capability_statement_constellr_PUBLIC.pdf).   -->
 
-<h2 id="footnotes">Footnotes</h2>
+<p><strong>Footnotes</strong>
+<br> </p>
 <div class="footnote">
 <hr />
 <ol>
 <li id="fn:custom-label">
-<p>Defined as resampled pixel size of Land Surface Temperature (LST) products. For LSTprecision native nadir looking Ground Sampling Distance (GSD) at 510 km altitude is 27.3 m for Thermal Infrared data. GSD defined as a pixel projection on ground.&#160;<a class="footnote-backref" href="#fnref:custom-label" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+<p>Defined as resampled pixel size of Land Surface Temperature and Reflectance products.&#160;<a class="footnote-backref" href="#fnref:custom-label" title="Jump back to footnote 1 in the text">&#8617;</a></p>
 </li>
 <li id="fn:2">
 <p>For standard orders adhering to MTT and latency SLAs.&#160;<a class="footnote-backref" href="#fnref:2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
@@ -1699,13 +1974,13 @@ This document is intented to always provide you the latest version of our capabi
 <p>For standard orders. Max AOI coverage is ensured within the delivered strip.&#160;<a class="footnote-backref" href="#fnref:3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
 </li>
 <li id="fn:4">
-<p>For LSTprecision frequency relates to the geometric revisit time, defined as the mean number of observation opportunities over a period of 3 months. In 2025 &lt; 4 days is equatorial, &lt; 3 days at ± 40°+ latitudes and &lt; 2 days between ± 60° and ± 80° latitude.&#160;<a class="footnote-backref" href="#fnref:4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+<p>Mean geometric revisit time, defined as the mean time between observation opportunities over a period of 3 months, combining day and night passes of all HiVE satellites with off-nadir pointing up to 30°. Actual acquisition frequency also depends on cloud cover and tasking load.&#160;<a class="footnote-backref" href="#fnref:4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
 </li>
 <li id="fn:5">
 <p>Defined as solar local time, which is time based on the Sun’s actual position in the sky at your location, without considering time zones or daylight saving shifts.&#160;<a class="footnote-backref" href="#fnref:5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
 </li>
 <li id="fn:6">
-<p>Defined as absolute temperature error. Value defined at Mid-Latitude Summer atmosphere, ground temperature of 295 K, ground cover with emissivity 0.98. High atmospheric water vapour may lead to local deviations in temperature accuracy. The Noise Equivalent Temperature Difference (NETD) is defined as the minimum resolvable temperature difference.&#160;<a class="footnote-backref" href="#fnref:6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+<p>Defined as absolute temperature error. Value defined at Mid-Latitude Summer atmosphere, ground temperature of 295 K, ground cover with emissivity 0.98. High atmospheric water vapour may lead to local deviations in temperature accuracy.&#160;<a class="footnote-backref" href="#fnref:6" title="Jump back to footnote 6 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
 </li>
 <li id="fn:7">
 <p>Available for orders placed Monday to Friday, 9.00 am until 4.00 pm Central European Time.&#160;<a class="footnote-backref" href="#fnref:7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
@@ -1713,6 +1988,15 @@ This document is intented to always provide you the latest version of our capabi
 <li id="fn:8">
 <p>Defined as the time between image acquisition by a satellite and delivery of LST data corresponding to the acquisition. 2σ (95%) over 1000 deliveries.​
 ​&#160;<a class="footnote-backref" href="#fnref:8" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:mtf">
+<p>At L1A; TIR at native GSD (28.9 m); VNIR after binning.&#160;<a class="footnote-backref" href="#fnref:mtf" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:psf">
+<p>At L1A; TIR at native GSD (28.9 m); VNIR after binning.&#160;<a class="footnote-backref" href="#fnref:psf" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:snr">
+<p>At L1A; after TDI (TIR) and pixel binning (VNIR).&#160;<a class="footnote-backref" href="#fnref:snr" title="Jump back to footnote 11 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:snr" title="Jump back to footnote 11 in the text">&#8617;</a><a class="footnote-backref" href="#fnref3:snr" title="Jump back to footnote 11 in the text">&#8617;</a></p>
 </li>
 </ol>
 </div>
@@ -1798,6 +2082,8 @@ This document is intented to always provide you the latest version of our capabi
         <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+      
+        <script src="../javascripts/band-toggle.js"></script>
       
     
     
