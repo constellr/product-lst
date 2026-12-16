@@ -13,6 +13,7 @@ nav:
     - Data Bundle Description: LST-precision-data-bundle-description.md
     - Metadata Explanation: LST-precision-metadata.md
     - Calibration and Validation: LST-precision-cal-val-procedure.md
+    - Known Issues: LST-precision-known-issues.md
   - How to access our data:
     - Open Data Programme:
       - Overview: open-data-programme.md
@@ -110,6 +111,7 @@ extra_javascript:
   - javascripts/mathjax.js #imo not needed, for math equations, no javascripts folder either
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js #imo not needed, for math equations
   - https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js
+  - javascripts/band-toggle.js
 
 plugins:
   - search
