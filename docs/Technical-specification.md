@@ -51,7 +51,7 @@ tr:has(.sep) td { border-bottom: 1.5px dashed #888; }
 | VNIR02 – 490 nm | 3.9 / 4.8 |
 | VNIR03 – 560 nm | 2.2 / 4.3 |
 | VNIR04 – 665 nm | 2.3 / 3.1 |
-| VNIR05 – 705 nm | 1.2/ 1.5 |
+| VNIR05 – 705 nm | 1.2 / 1.5 |
 | VNIR06 – 740 nm | 1.3 / 1.4 |
 | VNIR07 – 783 nm | 1.3 / 1.4 |
 | VNIR08 – 842 nm | 2.0 / 2.0 |
