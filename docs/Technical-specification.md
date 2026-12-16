@@ -111,7 +111,8 @@ The End User Platform shows this expected coverage, and a cut-off warning when i
 ## Capability Statement
 This document is intented to always provide you the latest version of our capability statement. Download [here](https://constdataext.blob.core.windows.net/constellr-public/Capability_Statement/Capability_statement_constellr_PUBLIC.pdf).   -->
 
-## Footnotes
+**Footnotes**
+<br> 
 [^custom-label]: Defined as resampled pixel size of Land Surface Temperature and Reflectance products.
 
 [^2]: For standard orders adhering to MTT and latency SLAs.

@@ -13,6 +13,7 @@ nav:
     - Data Bundle Description: LST-precision-data-bundle-description.md
     - Metadata Explanation: LST-precision-metadata.md
     - Calibration and Validation: LST-precision-cal-val-procedure.md
+    - Known Issues: LST-precision-known-issues.md
   - How to access our data:
     - Open Data Programme:
       - Overview: open-data-programme.md

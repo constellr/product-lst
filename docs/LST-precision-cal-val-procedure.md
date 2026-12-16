@@ -71,7 +71,8 @@ The cloud and cloud masking algorithm uses the VNIR data as an input. Here the s
 
 
 
-## Footnotes
+**Footnotes**
+<br> 
 [^custom-label]: Land Product Validation Subgroup (Working Group On Calibration And Validation Committee On Earth Observation Satellites), “Land Surface Temperature Product Validation Best Practice Protocol,” 2017, doi: 10.5067/DOC/CEOSWGCV/LPV/LST.001. 
 Land Product Validation Subgroup (Working Group On Calibration And Validation Committee On Earth Observation Satellites), “Global Surface Albedo Product Validation Best Practice Protocol,” 2018, doi: 10.5067/DOC/CEOSWGCV/LPV/ALBEDO.001. 
 [^2]: Skakun et al., "Cloud Mask Intercomparison eXercise (CMIX): An evaluation of cloud masking algorithms for Landsat 8 and Sentinel-2", 2022, doi: https://doi.org/10.1016/j.rse.2022.112990 
